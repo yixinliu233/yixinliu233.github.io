@@ -118,10 +118,10 @@
       "LLM Hallucination Detection",
       "Time-Series Analysis"
     ],
-    "outputs": "DeMTS (Preprint 2026)",
+    "outputs": "DeMTS (AAAI 2027)",
     "tone": "blue",
     "output_links": {
-      "DeMTS (Preprint 2026)": "https://arxiv.org/pdf/2608.14632"
+      "DeMTS (AAAI 2027)": "https://arxiv.org/pdf/2608.14632"
     },
     "group": "current"
   },
@@ -168,11 +168,12 @@
       "Graph Anomaly Detection",
       "Graph Learning"
     ],
-    "outputs": "FreeGAD (CIKM 2025) · FedCIGAR (IJCAI 2026)",
+    "outputs": "FreeGAD (CIKM 2025) · FedCIGAR (IJCAI 2026) · CORE (AAAI 2027)",
     "tone": "blue",
     "output_links": {
       "FreeGAD (CIKM 2025)": "https://arxiv.org/pdf/2508.10594",
-      "FedCIGAR (IJCAI 2026)": "https://arxiv.org/pdf/2605.09428"
+      "FedCIGAR (IJCAI 2026)": "https://arxiv.org/pdf/2605.09428",
+      "CORE (AAAI 2027)": "https://arxiv.org/pdf/2607.27615"
     },
     "group": "current"
   },
@@ -189,6 +190,22 @@
     "output_links": {
       "SIM (ICDM 2026)": "https://arxiv.org/pdf/2609.08200",
       "MCA2 (ECML-PKDD 2026)": "https://arxiv.org/pdf/2601.17786"
+    },
+    "group": "current"
+  },
+  {
+    "name": "Haoran Dan",
+    "initials": "HD",
+    "role": "Master’s Student",
+    "institution": "Xinjiang University, China",
+    "topics": [
+      "Graph Anomaly Detection",
+      "Generalist Graph Learning"
+    ],
+    "outputs": "GRAND (AAAI 2027)",
+    "tone": "blue",
+    "output_links": {
+      "GRAND (AAAI 2027)": "https://openreview.net/pdf?id=vJQdQFpoXG"
     },
     "group": "current"
   },
