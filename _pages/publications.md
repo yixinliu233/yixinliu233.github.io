@@ -16,6 +16,26 @@ author_profile: true
 ## Conference
 -----
 
+* DeMTS: Denoising Trajectories as Multivariate Time Series for Hallucination Detection in Diffusion Language Models<br>
+Xin Zhang, Yili Wang, Yue Tan, Xin He, Yanyu Qian, **Yixin Liu<sup>✉</sup>**, Yi Chang, Shirui Pan, Xin Wang.<br>
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+* CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection<br>
+Yunfeng Zhao, Qingfeng Chen, Yue Tan, Shiyuan Li, Yili Wang, **Yixin Liu<sup>✉</sup>**, Shirui Pan.<br>
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+* SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring<br>
+Enguang Zuo, Lei Song, Yue Tan, Cheng Chen, Chen Chen, **Yixin Liu<sup>✉</sup>**.<br>
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+* GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection<br>
+Haoran Dan, Junjun Pan, Yue Tan, Min Li, Enguang Zuo, **Yixin Liu<sup>✉</sup>**.<br>
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
+* TriGO: Learning Noise-Resistant Graph Neural Networks on Extremely Noisy Graphs via Tri-level Optimization<br>
+Qi Lin, Yujing Liu, **Yixin Liu**, Jiaxin Gao, Siyang Guo, Junbo Wang.<br>
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
+
 * TRE: Training-Free Hallucination Detection for Diffusion Language Models<br>
 Pengcheng Weng&#42;, Yanyu Qian&#42;, Yue Tan&#42;, **Yixin Liu<sup>✉</sup>**.<br>
 Conference of the European Chapter of the Association for Computational Linguistics (**EACL**), 2027.

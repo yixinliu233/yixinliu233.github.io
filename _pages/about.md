@@ -237,6 +237,34 @@ Selected Papers
 <div id="pub-list">
 
 <div class="pub-card" data-topic="hallucination">
+  <span class="badge-venue">AAAI 2027</span>
+  <span class="pub-title">DeMTS: Denoising Trajectories as Multivariate Time Series for Hallucination Detection in Diffusion Language Models</span>
+  <span class="pub-links"><a href="https://arxiv.org/pdf/2608.14632">Paper</a></span>
+  <span class="pub-authors">Xin Zhang, Yili Wang, Yue Tan, Xin He, Yanyu Qian, <span class="me">Yixin Liu<sup>✉</sup></span>, Yi Chang, Shirui Pan, Xin Wang</span>
+</div>
+
+<div class="pub-card" data-topic="ad tabular">
+  <span class="badge-venue">AAAI 2027</span>
+  <span class="pub-title">CORE: In-Context Reconstruction for Unified Tabular Anomaly Detection</span>
+  <span class="pub-links"><a href="https://arxiv.org/pdf/2607.27615">Paper</a></span>
+  <span class="pub-authors">Yunfeng Zhao, Qingfeng Chen, Yue Tan, Shiyuan Li, Yili Wang, <span class="me">Yixin Liu<sup>✉</sup></span>, Shirui Pan</span>
+</div>
+
+<div class="pub-card" data-topic="gad">
+  <span class="badge-venue">AAAI 2027</span>
+  <span class="pub-title">SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring</span>
+  <span class="pub-links"><a href="https://openreview.net/pdf?id=CxUWcGNLmZ">Paper</a></span>
+  <span class="pub-authors">Enguang Zuo, Lei Song, Yue Tan, Cheng Chen, Chen Chen, <span class="me">Yixin Liu<sup>✉</sup></span></span>
+</div>
+
+<div class="pub-card" data-topic="gad">
+  <span class="badge-venue">AAAI 2027</span>
+  <span class="pub-title">GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection</span>
+  <span class="pub-links"><a href="https://openreview.net/pdf?id=vJQdQFpoXG">Paper</a></span>
+  <span class="pub-authors">Haoran Dan, Junjun Pan, Yue Tan, Min Li, Enguang Zuo, <span class="me">Yixin Liu<sup>✉</sup></span></span>
+</div>
+
+<div class="pub-card" data-topic="hallucination">
   <span class="badge-venue">EACL 2027</span>
   <span class="pub-title">TRE: Training-Free Hallucination Detection for Diffusion Language Models</span>
   <span class="pub-links"><a href="https://arxiv.org/pdf/2607.22661">Paper</a></span>
