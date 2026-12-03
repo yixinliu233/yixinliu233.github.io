@@ -28,7 +28,16 @@ My research aims to build intelligent systems that can act (Agentic AI), underst
 
 - Anomaly Detection on Text Data: [TRE (EACL'27)](https://arxiv.org/pdf/2607.22661), [MCA2 (ECML-PKDD'26)](https://arxiv.org/pdf/2601.17786), [DiFA (ICDM'26)](), [SIM (ICDM'26)]()
 
-- Anomaly Detection on Tabular Data: [OFA-TAD (ICML'26)](https://arxiv.org/pdf/2603.14407), [CORE (arXiv)](https://arxiv.org/pdf/2607.27615)
+- Anomaly Detection on Tabular Data: [OFA-TAD (ICML'26)](https://arxiv.org/pdf/2603.14407), [CORE (AAAI'27)](https://arxiv.org/pdf/2607.27615)
+
+</details>
+
+<details class="mm-collapse" markdown="1">
+<summary>LLM Hallucination</summary>
+
+- Hallucination Detection: [DynHD (EMNLP'26)](https://arxiv.org/pdf/2603.16459), [DeMTS (AAAI'27)](https://arxiv.org/pdf/2608.14632), [TRE (EACL'27)](https://arxiv.org/pdf/2607.22661)
+
+- Hallucination Mitigation: [TraceSteer (arXiv'26)](https://arxiv.org/pdf/2610.18173)
 
 </details>
 
@@ -78,7 +87,7 @@ My research aims to build intelligent systems that can act (Agentic AI), underst
 
 - Tabular Data Imputation: [SimpDM (CIKM'24)](https://dl.acm.org/doi/pdf/10.1145/3627673.3679829)
 
-- Tabular Data Anomaly Detection: [OFA-TAD (ICML'26)](https://arxiv.org/pdf/2603.14407), [CORE (arXiv)](https://arxiv.org/pdf/2607.27615)
+- Tabular Data Anomaly Detection: [OFA-TAD (ICML'26)](https://arxiv.org/pdf/2603.14407), [CORE (AAAI'27)](https://arxiv.org/pdf/2607.27615)
 
 </details>
 
