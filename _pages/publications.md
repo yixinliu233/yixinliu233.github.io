@@ -16,18 +16,6 @@ author_profile: true
 ## Conference
 -----
 
-* Reformulates Topology as the Key to Graph-level Anomaly Detection<br>
-Junjun Pan, Puquan Chen, Yue Tan, Enguang Zuo, **Yixin Liu**.<br>
-IEEE Symposium Series on Computational Intelligence (**SSCI**), 2027.
-
-* MeCRL: Multi-view Ego–Context Relation Learning for Graph Anomaly Detection<br>
-Shiyuan Li, Jin Liu, Yue Tan, **Yixin Liu**.<br>
-IEEE Symposium Series on Computational Intelligence (**SSCI**), 2027.
-
-* RecGAD: Reconciling Topology and Semantics for Generalist Graph Anomaly Detection<br>
-Yujing Liu, **Yixin Liu**, Yue Tan, Yanyu Qian.<br>
-IEEE Symposium Series on Computational Intelligence (**SSCI**), 2027.
-
 * DeMTS: Denoising Trajectories as Multivariate Time Series for Hallucination Detection in Diffusion Language Models<br>
 Xin Zhang, Yili Wang, Yue Tan, Xin He, Yanyu Qian, **Yixin Liu<sup>✉</sup>**, Yi Chang, Shirui Pan, Xin Wang.<br>
 AAAI Conference on Artificial Intelligence (**AAAI**), 2027.
@@ -58,6 +46,18 @@ Conference of the European Chapter of the Association for Computational Linguist
 Qishuang Fu, Hang Zheng, Xihan Xiong, Joseph Liu, **Yixin Liu**, Shirui Pan, Qin Wang, Weiqing Wang, Zhipeng Wang, Tsz Hon Yuen.  
 ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems (**SIGMETRICS**), 2027.
 
+
+* Reformulates Topology as the Key to Graph-level Anomaly Detection<br>
+Junjun Pan, Puquan Chen, Yue Tan, Enguang Zuo, **Yixin Liu**.<br>
+IEEE Symposium Series on Computational Intelligence (**SSCI**), 2027.
+
+* MeCRL: Multi-view Ego–Context Relation Learning for Graph Anomaly Detection<br>
+Shiyuan Li, Jin Liu, Yue Tan, **Yixin Liu**.<br>
+IEEE Symposium Series on Computational Intelligence (**SSCI**), 2027.
+
+* RecGAD: Reconciling Topology and Semantics for Generalist Graph Anomaly Detection<br>
+Yujing Liu, **Yixin Liu**, Yue Tan, Yanyu Qian.<br>
+IEEE Symposium Series on Computational Intelligence (**SSCI**), 2027.
 
 
 * AtlasULP: Domain-aware Universal Link Prediction via Relation Atlas  
