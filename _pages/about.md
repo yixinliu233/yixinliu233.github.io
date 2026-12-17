@@ -124,7 +124,7 @@ News
 ------
 
 <div id="news-list" markdown="1">
-* 🚀 2026/12: Our ARC Discovery Project 2027 "Training, Adapting, and Safeguarding Graph Foundation Models" (AU$686,049) has been successfully granted and funded. 
+* 🚀 2026/12: Our [ARC Discovery Project 2027](https://rms.arc.gov.au/RMS/Report/Download/Report/a3f6be6e-33f7-4fb5-98a6-7526aaa184cf/299) "Training, Adapting, and Safeguarding Graph Foundation Models" (AU$686,049) has been successfully granted! 
 * 🌟 2026/10: Honored to be named among [the World's Top 2% Scientists 2026](https://topresearcherslist.com/Home/Profile/1103860) by Stanford University/Elsevier for the second time!
 * 🎓 2026/01: Honored and excited to be appointed as a Lecturer (Assistant Professor equivalent) at Griffith University!
 * 🏆 2025/11: Honored and thrilled to receive [ARC DECRA Fellowship 2026](https://rms.arc.gov.au/RMS/Report/Download/Report/a3f6be6e-33f7-4fb5-98a6-7526aaa184cf/285) (AU$500,386) for supporting my research on graph anomaly detection!
