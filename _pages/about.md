@@ -124,10 +124,11 @@ News
 ------
 
 <div id="news-list" markdown="1">
-* 2026/12: Four papers have been accepted by ICLR 2027, on [generalist graph anomaly detection](https://openreview.net/pdf?id=tEGsIB9xna), [unified graph anomaly detection](https://openreview.net/pdf?id=l6t7NumkvZ), [long-context reasoning (AdaMem)](https://openreview.net/pdf?id=QYVowXx10h), and [deception evaluation in LLM agents (DecepEval)](https://openreview.net/pdf?id=MhMDlXKX57).
+* 🚀 2026/12: Our ARC Discovery Project 2027 "Training, Adapting, and Safeguarding Graph Foundation Models" (AU$686,049) has been successfully granted and funded. 
 * 🌟 2026/10: Honored to be named among [the World's Top 2% Scientists 2026](https://topresearcherslist.com/Home/Profile/1103860) by Stanford University/Elsevier for the second time!
 * 🎓 2026/01: Honored and excited to be appointed as a Lecturer (Assistant Professor equivalent) at Griffith University!
 * 🏆 2025/11: Honored and thrilled to receive [ARC DECRA Fellowship 2026](https://rms.arc.gov.au/RMS/Report/Download/Report/a3f6be6e-33f7-4fb5-98a6-7526aaa184cf/285) (AU$500,386) for supporting my research on graph anomaly detection!
+* 2026/12: Our papers on graph anomaly detection foundation models ([TS-GGAD](https://openreview.net/pdf?id=tEGsIB9xna) and [UniTRACER](https://openreview.net/pdf?id=l6t7NumkvZ)) and LLMs ([AdaMem](https://openreview.net/pdf?id=QYVowXx10h) and [DecepEval](https://openreview.net/pdf?id=MhMDlXKX57)) have been accepted by ICLR 2027 (x4). 
 * 2026/12: Our papers on [hallucination detection](https://arxiv.org/pdf/2608.14632), graph anomaly detection ([GRAND]() and [Safe-GAD]()), [tabular anomaly detection](https://arxiv.org/pdf/2607.27615), and [graph neural networks]() have been accepted by AAAI 2027 (x5). 
 * 2026/11: Our paper on [diffusion LM hallucination detection](https://arxiv.org/pdf/2607.22661) has been accepted by EACL 2027.
 * 2026/09: Our papers on foundation models for [graph anomaly detection](https://arxiv.org/pdf/2611.07706) and [link prediction](https://arxiv.org/pdf/2611.07347) have been accepted by NeurIPS 2026 (x2). See you in Sydney🐨!
