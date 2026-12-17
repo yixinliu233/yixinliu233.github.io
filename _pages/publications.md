@@ -16,6 +16,22 @@ author_profile: true
 ## Conference
 -----
 
+* Is Real-World Training Data Necessary for Generalist Graph Anomaly Detection?<br>
+Yujing Liu, **Yixin Liu**, Yue Tan, Xiaofeng Cao, Alan Wee-Chung Liew, Heng Tao Shen, Shirui Pan.<br>
+International Conference on Learning Representations (**ICLR**), 2027.
+
+* Unified Graph Anomaly Detection with Target-Context Evidence Reconstruction<br>
+Junjun Pan, Yue Tan, **Yixin Liu**, Yu Zheng, Can Wang, Alan Wee-Chung Liew, Shirui Pan.<br>
+International Conference on Learning Representations (**ICLR**), 2027.
+
+* AdaMem: Adaptive Memory Organization for Scalable Long-Context Reasoning<br>
+Yiming Xu, Xu Nuo, Zihan Chen, **Yixin Liu**, Qika Lin, Bin Shi, Bo Dong, Chao Shen.<br>
+International Conference on Learning Representations (**ICLR**), 2027.
+
+* DecepEval: A Benchmark for Evaluating Deception in LLM Agents<br>
+Yiming Xu, Hongyue Yu, Beihua Yang, Zihan Chen, **Yixin Liu**, Zhen Peng, Bin Shi, Bo Dong, Chao Shen, Irwin King, Qinghua Zheng.<br>
+International Conference on Learning Representations (**ICLR**), 2027.
+
 * DeMTS: Denoising Trajectories as Multivariate Time Series for Hallucination Detection in Diffusion Language Models<br>
 Xin Zhang, Yili Wang, Yue Tan, Xin He, Yanyu Qian, **Yixin Liu<sup>✉</sup>**, Yi Chang, Shirui Pan, Xin Wang.<br>
 AAAI Conference on Artificial Intelligence (**AAAI**), 2027.

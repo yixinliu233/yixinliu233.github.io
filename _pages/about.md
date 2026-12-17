@@ -24,7 +24,7 @@ My research aims to build intelligent systems that can act (Agentic AI), underst
 <details class="mm-collapse" markdown="1">
 <summary>Anomaly Detection</summary>
 
-- Anomaly/Fraud Detection on Graph Data: [CoLA (TNNLS'21)](https://arxiv.org/pdf/2103.00113.pdf), [TADDY (TKDE'21)](https://arxiv.org/pdf/2106.09876.pdf), [SL-GAD (TKDE'21)](https://arxiv.org/pdf/2108.09896), [ANEMONE (CIKM'21)](https://dl.acm.org/doi/10.1145/3459637.3482057), [PREM (ICDM'23)](https://arxiv.org/pdf/2310.11676), [SIGNET (NeurIPS'23)](https://arxiv.org/pdf/2310.16520.pdf), [ARC (NeurIPS'24)](https://arxiv.org/pdf/2405.16771), [FM4GAD Survey (ICKG'25)](https://arxiv.org/pdf/2509.06609), [HUGE (AAAI'25)](https://arxiv.org/pdf/2502.13308), [FreeGAD (CIKM'25)](https://arxiv.org/pdf/2508.10594), [UB-GOLD (ICLR'25)](https://arxiv.org/pdf/2406.15523), [TUNE (AAAI'26)](https://arxiv.org/pdf/2511.07023), [GenGLAD (NeurIPS'26)](https://arxiv.org/pdf/2611.07706)
+- Anomaly/Fraud Detection on Graph Data: [CoLA (TNNLS'21)](https://arxiv.org/pdf/2103.00113.pdf), [TADDY (TKDE'21)](https://arxiv.org/pdf/2106.09876.pdf), [SL-GAD (TKDE'21)](https://arxiv.org/pdf/2108.09896), [ANEMONE (CIKM'21)](https://dl.acm.org/doi/10.1145/3459637.3482057), [PREM (ICDM'23)](https://arxiv.org/pdf/2310.11676), [SIGNET (NeurIPS'23)](https://arxiv.org/pdf/2310.16520.pdf), [ARC (NeurIPS'24)](https://arxiv.org/pdf/2405.16771), [FM4GAD Survey (ICKG'25)](https://arxiv.org/pdf/2509.06609), [HUGE (AAAI'25)](https://arxiv.org/pdf/2502.13308), [FreeGAD (CIKM'25)](https://arxiv.org/pdf/2508.10594), [UB-GOLD (ICLR'25)](https://arxiv.org/pdf/2406.15523), [TUNE (AAAI'26)](https://arxiv.org/pdf/2511.07023), [GenGLAD (NeurIPS'26)](https://arxiv.org/pdf/2611.07706), [Real-World Training Data Study (ICLR'27)](https://openreview.net/pdf?id=tEGsIB9xna), [Target-Context Evidence Reconstruction (ICLR'27)](https://openreview.net/pdf?id=l6t7NumkvZ)
 
 - Anomaly Detection on Text Data: [TRE (EACL'27)](https://arxiv.org/pdf/2607.22661), [MCA2 (ECML-PKDD'26)](https://arxiv.org/pdf/2601.17786), [DiFA (ICDM'26)](), [SIM (ICDM'26)]()
 
@@ -124,6 +124,7 @@ News
 ------
 
 <div id="news-list" markdown="1">
+* 2026/12: Four papers have been accepted by ICLR 2027, on [generalist graph anomaly detection](https://openreview.net/pdf?id=tEGsIB9xna), [unified graph anomaly detection](https://openreview.net/pdf?id=l6t7NumkvZ), [long-context reasoning (AdaMem)](https://openreview.net/pdf?id=QYVowXx10h), and [deception evaluation in LLM agents (DecepEval)](https://openreview.net/pdf?id=MhMDlXKX57).
 * 🌟 2026/10: Honored to be named among [the World's Top 2% Scientists 2026](https://topresearcherslist.com/Home/Profile/1103860) by Stanford University/Elsevier for the second time!
 * 🎓 2026/01: Honored and excited to be appointed as a Lecturer (Assistant Professor equivalent) at Griffith University!
 * 🏆 2025/11: Honored and thrilled to receive [ARC DECRA Fellowship 2026](https://rms.arc.gov.au/RMS/Report/Download/Report/a3f6be6e-33f7-4fb5-98a6-7526aaa184cf/285) (AU$500,386) for supporting my research on graph anomaly detection!
@@ -244,6 +245,20 @@ Selected Papers
 </div>
 
 <div id="pub-list">
+
+<div class="pub-card" data-topic="gad">
+  <span class="badge-venue">ICLR 2027</span>
+  <span class="pub-title">Is Real-World Training Data Necessary for Generalist Graph Anomaly Detection?</span>
+  <span class="pub-links"><a href="https://openreview.net/pdf?id=tEGsIB9xna">Paper</a></span>
+  <span class="pub-authors">Yujing Liu, <span class="me">Yixin Liu</span>, Yue Tan, Xiaofeng Cao, Alan Wee-Chung Liew, Heng Tao Shen, Shirui Pan</span>
+</div>
+
+<div class="pub-card" data-topic="gad">
+  <span class="badge-venue">ICLR 2027</span>
+  <span class="pub-title">Unified Graph Anomaly Detection with Target-Context Evidence Reconstruction</span>
+  <span class="pub-links"><a href="https://openreview.net/pdf?id=l6t7NumkvZ">Paper</a></span>
+  <span class="pub-authors">Junjun Pan, Yue Tan, <span class="me">Yixin Liu</span>, Yu Zheng, Can Wang, Alan Wee-Chung Liew, Shirui Pan</span>
+</div>
 
 <div class="pub-card" data-topic="hallucination">
   <span class="badge-venue">AAAI 2027</span>
